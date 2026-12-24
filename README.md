@@ -4,6 +4,8 @@ Turn a citation network (your papers plus the papers they relate to) into a **si
 
 Zoomed out, each research topic is a glowing, translucent neon light beam running through time (old papers at the bottom, new at the top). Related topics merge into one wider beam. Zoom in and the beams give way to individual papers and the citation lines between them.
 
+**Live demo:** https://iron-lion.github.io/myRT/ (built from `examples/tree.json`)
+
 ## Features
 - **Light:** Python standard library for the build step, vanilla JS and Canvas 2D for the viewer. No npm, no bundler, no network access at view time. The output is one `.html` file, small enough to paste into a Google Sites embed.
 - **Fast data structures:** integer-indexed arrays and CSR (compressed sparse row) edges. Search, neighbor lookup and filtering are linear time.
