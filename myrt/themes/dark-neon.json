@@ -1,0 +1,13 @@
+{
+  "name": "dark-neon",
+  "background": "#05060d",
+  "ui": { "fg": "#cfe8ff", "panel": "rgba(10,14,28,0.78)", "border": "rgba(120,200,255,0.25)", "font": "ui-sans-serif, system-ui, sans-serif" },
+  "axis": { "alpha": 0.07, "size": 16, "labelAlpha": 0.7 },
+  "beam": { "alpha": 0.3, "haloAlpha": 0.14, "haloScale": 2.6, "coreAlpha": 0.85, "coreWidth": 4, "coreFrac": 0.14, "minWidth": 70, "falloff": 1.9, "coreWhite": 0.65, "pulse": 0.08, "width": 130, "spanFactor": 0.6, "splitFrom": 1.3, "splitTo": 2.2, "splitStep": 1.6, "fadeFrom": 4, "fadeTo": 8, "labelSize": 16, "labelBg": "rgba(5,6,13,0.62)", "labelPad": 10, "labelBorder": 0.45, "labelGrow": 0.3 },
+  "edge": { "color": "#7d9cc8", "mineColor": "#ff1744", "mineWidth": 1.5, "relatedFactor": 0.3, "alpha": 0.45, "width": 1.2, "fadeFrom": 2, "fadeTo": 4, "curve": 0.12 },
+  "node": { "relatedAlpha": 0.45, "radius": 4, "mineRadius": 7, "glow": 12, "showFrom": 2.5, "labelFrom": 5, "mineLabelFrom": 2, "labelSize": 12, "labelWidth": 113, "labelLines": 4 },
+  "sparkle": { "enabled": true, "spacing": 80, "max": 45, "speed": 0.03, "size": 1.8, "alpha": 0.95, "blur": 9, "color": "#ffffff" },
+  "view": { "margin": 260, "minZoom": 1, "maxZoom": 6 },
+  "highlight": { "color": "#ffffff", "alpha": 0.95, "selected": { "color": "#ffffff", "shape": "circle" }, "refs": { "color": "#ffb020", "shape": "diamond" }, "citedBy": { "color": "#40ff9a", "shape": "triangle" } },
+  "dim": 0.15
+}

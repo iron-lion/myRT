@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>my research tree</title>
+<style>
+  html,body{margin:0;height:100%;overflow:hidden;background:var(--bg);color:var(--fg);font-family:var(--font)}
+  canvas{display:block;width:100%;height:100%;cursor:grab}
+  canvas:active{cursor:grabbing}
+  .panel{position:fixed;background:var(--panel);border:1px solid var(--border);border-radius:8px;padding:8px 10px;backdrop-filter:blur(6px)}
+  #search{top:12px;left:12px;width:280px}
+  #search input{width:100%;box-sizing:border-box;background:transparent;border:0;border-bottom:1px solid var(--border);color:inherit;font:inherit;padding:4px;outline:none}
+  #results div{padding:3px 4px;cursor:pointer;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  #results div:hover{background:rgba(255,255,255,.08)}
+  #info{top:12px;left:12px;max-width:360px;font-size:13px;display:none}
+  #info a{color:inherit}
+  #info .legend{margin:6px 0;font-size:12px}
+  #rel{max-height:200px;overflow:auto;font-size:12px}
+  #rel div{padding:1px 0;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div class="panel" id="search"><input id="q" placeholder="search title / author / year…" autocomplete="off"><div id="results"></div></div>
+<div class="panel" id="info"></div>
+<script>
+const DATA=/*__DATA__*/;
+const THEME=/*__THEME__*/;
+/*__JS__*/
+</script>
+</body>
+</html>

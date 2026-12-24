@@ -1,0 +1,174 @@
+{
+ "themes": [
+  {
+   "id": "ml",
+   "label": "Machine learning for biology",
+   "color": "#6aa0ff",
+   "abstract": "Learning from sequences and structures."
+  },
+  {
+   "id": "seq",
+   "label": "Sequence models",
+   "color": "#00e5ff",
+   "parent": "ml"
+  },
+  {
+   "id": "prot",
+   "label": "Protein structure",
+   "color": "#ff2bd6",
+   "parent": "ml"
+  },
+  {
+   "id": "pomics",
+   "label": "Proteomics",
+   "color": "#c8ff3b",
+   "abstract": "Measuring proteins at scale."
+  },
+  {
+   "id": "sc",
+   "label": "Single-cell proteomics",
+   "color": "#9dff3b",
+   "parent": "pomics"
+  },
+  {
+   "id": "quant",
+   "label": "Quantitative MS",
+   "color": "#ffd23b",
+   "parent": "pomics"
+  }
+ ],
+ "papers": [
+  {
+   "id": "p1",
+   "title": "Attention for protein language models",
+   "authors": [
+    "Lee A",
+    "Kim B"
+   ],
+   "year": 2018,
+   "theme": "seq"
+  },
+  {
+   "id": "p2",
+   "title": "Deep contact prediction",
+   "authors": [
+    "Wang C"
+   ],
+   "year": 2018,
+   "theme": "prot"
+  },
+  {
+   "id": "p3",
+   "title": "Unsupervised protein representation learning",
+   "authors": [
+    "Rao D"
+   ],
+   "year": 2019,
+   "theme": "seq"
+  },
+  {
+   "id": "p4",
+   "title": "Structure prediction at atomic accuracy",
+   "authors": [
+    "Jumper J"
+   ],
+   "year": 2020,
+   "theme": "prot"
+  },
+  {
+   "id": "p5",
+   "title": "Label-free single-worm proteomics",
+   "authors": [
+    "Park Y"
+   ],
+   "year": 2021,
+   "theme": "sc",
+   "mine": true
+  },
+  {
+   "id": "p6",
+   "title": "Language models predict structure",
+   "authors": [
+    "Lin Z"
+   ],
+   "year": 2022,
+   "theme": "seq"
+  },
+  {
+   "id": "p7",
+   "title": "Imputation for single-cell proteomes",
+   "authors": [
+    "Park Y",
+    "Choi H"
+   ],
+   "year": 2022,
+   "theme": "sc",
+   "mine": true
+  },
+  {
+   "id": "p8",
+   "title": "Structure-aware proteome embeddings",
+   "authors": [
+    "Park Y"
+   ],
+   "year": 2024,
+   "theme": "prot",
+   "mine": true
+  },
+  {
+   "id": "p9",
+   "title": "Quantitative proteomics benchmark",
+   "authors": [
+    "Smith J"
+   ],
+   "year": 2020,
+   "theme": "quant"
+  }
+ ],
+ "cites": [
+  [
+   "p3",
+   "p1"
+  ],
+  [
+   "p4",
+   "p2"
+  ],
+  [
+   "p4",
+   "p1"
+  ],
+  [
+   "p6",
+   "p3"
+  ],
+  [
+   "p6",
+   "p4"
+  ],
+  [
+   "p5",
+   "p9"
+  ],
+  [
+   "p7",
+   "p5"
+  ],
+  [
+   "p7",
+   "p9"
+  ],
+  [
+   "p8",
+   "p4"
+  ],
+  [
+   "p8",
+   "p6"
+  ],
+  [
+   "p8",
+   "p7"
+  ]
+ ]
+}
