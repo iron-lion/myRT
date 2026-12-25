@@ -5,7 +5,7 @@ Turn a citation network (your papers plus the papers they relate to) into a **si
 Zoomed out, each research topic is a glowing, translucent neon light beam running through time (old papers at the bottom, new at the top). Related topics merge into one wider beam. Zoom in and the beams give way to individual papers and the citation lines between them.
 
 - **Examples:** https://iron-lion.github.io/myRT/ (built from `examples/tree.json`)
-- **Live demo:** https://www.yjpark.net/page
+- **Live demo:** https://www.yjpark.net/publications/topic
 
 
 ## Features
